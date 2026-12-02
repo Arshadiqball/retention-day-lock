@@ -1,0 +1,5 @@
+{
+  "spec": "policy retention days 30",
+  "anchor": "retention days",
+  "draft": "Keep retention days at 30."
+}
